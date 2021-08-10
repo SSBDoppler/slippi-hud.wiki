@@ -1,6 +1,6 @@
 ## Installing SlippiHUD
 To get started you should probably head over and [install node](https://nodejs.org)
-![plot](https://github.com/SSBDoppler/slippi-hud/tut/node.png)
+![img](https://github.com/SSBDoppler/slippi-hud/tut/node.png)
 
 Click that button and run the nodejs installer.
 
