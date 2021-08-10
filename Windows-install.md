@@ -42,9 +42,4 @@ followed by
 
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd3.png]]
 
-And finally you'll want to start nodecg
-`nodecg start`
-
-[[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd4.png]]
-
-You will have to navigate to the folder nodecg is setup in and type nodecg start into cmd everytime you want to start up SlippiHUD. ( you can create a bat file so you don't have to use cmd, I will detail that later)
+Now the node package is installed!
