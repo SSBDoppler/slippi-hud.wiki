@@ -1,4 +1,4 @@
-![NODE](https://github.com/SSBDoppler/slippi-hud/tut/node/png)## Installing SlippiHUD
+![NODE](https://github.com/SSBDoppler/slippi-hud/tut/node.png)## Installing SlippiHUD
 To get started you should probably head over and [install node](https://nodejs.org)
 [[https://github.com/SSBDoppler/slippi-hud/tut/node.png]]
 
