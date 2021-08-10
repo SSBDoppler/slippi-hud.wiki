@@ -1,6 +1,6 @@
 ## Installing SlippiHUD
 To get started you should probably head over and [install node](https://nodejs.org)
-(https://github.com/SSBDoppler/slippi-hud/tut/node.png)
+[[https://github.com/SSBDoppler/slippi-hud/tut/node.png]]
 
 Click that button and run the nodejs installer.
 
@@ -10,7 +10,7 @@ First press the windows button on your keyboard, then type cmd
 
 You should see something like this
 
-![plot](https://github.com/SSBDoppler/slippi-hud/tut/cmd.png)
+[[https://github.com/SSBDoppler/slippi-hud/tut/cmd.png]]
 
 What I and the nodecg website recommend is using nodecg cli for the rest of the install, it's quick and basically painless.
 
@@ -32,7 +32,7 @@ this will make the folder you install nodecg into
 Next
 `cd nodecg`
 CMD is now in nodecg (I used nodecj because I already have nodecg and you can't make a folder that already exists with mkdir)
-![plot](https://github.com/SSBDoppler/slippi-hud/tut/cmd2.png)
+[[https://github.com/SSBDoppler/slippi-hud/tut/cmd2.png]]
 
 you'll now want to 
 `nodecg setup`
@@ -45,6 +45,6 @@ followed by
 And finally you'll want to start nodecg
 `nodecg start`
 
-![plot](https://github.com/SSBDoppler/slippi-hud/tut/cmd4.png)
+[[https://github.com/SSBDoppler/slippi-hud/tut/cmd4.png]]
 
 You will have to navigate to the folder nodecg is setup in and type nodecg start into cmd everytime you want to start up SlippiHUD. ( you can create a bat file so you don't have to use cmd, I will detail that later)
