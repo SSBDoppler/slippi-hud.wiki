@@ -8,9 +8,9 @@ I good tutorial if you don't know how to do this can be [found here](https://doc
 
 Select Console Relay in the dashboard and enter the port the slippi desktop app gives you.
 
-![plot](./tut/slippi.png)
+[[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/slippi.png]]
 
-![plot](./tut/slippi.png)
+[[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/relay.png]]
 
 Press connect on the dashboard
 
