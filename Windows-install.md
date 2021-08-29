@@ -43,3 +43,12 @@ followed by
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd3.png]]
 
 Now the node package is installed!
+
+Lastly you'll now need to `nodecg/cfg`
+
+create a file named `slippi-hud.json`
+
+and enter
+`{
+	"hudTemplatePath": "elements/templates"
+}`
