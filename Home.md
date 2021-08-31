@@ -9,6 +9,7 @@
 
 [Displaying Overlay](https://github.com/SSBDoppler/slippi-hud/wiki/Showing-us-those-beautiful-overlay-magics)
 
+[Creating a BAT file](https://github.com/SSBDoppler/slippi-hud/wiki/Creating-a-bat-file)
 ## Building your own HUD
 [Basic Structure](https://github.com/SSBDoppler/slippi-hud/wiki/Building-your-own-overlay)
 
