@@ -1,4 +1,4 @@
-#Welcome to the slippi-hud wiki!
+# Welcome to the slippi-hud wiki!
 
 ## First Time User Tutorials
 [Installing](https://github.com/SSBDoppler/slippi-hud/wiki/Windows-install)
