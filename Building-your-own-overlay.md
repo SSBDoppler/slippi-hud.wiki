@@ -30,3 +30,4 @@ return css`
 ```
 To make this work with the overlay switching compatibility of the dashboard you will style script the webpage with the <style></style> tags in the return html instead of the return css LIT function.
 
+You can find a list of variables [here](https://github.com/SSBDoppler/slippi-hud/wiki/Variables-that-can-be-called) 
