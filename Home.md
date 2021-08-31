@@ -1,3 +1,15 @@
-Welcome to the slippi-hud wiki!
+#Welcome to the slippi-hud wiki!
 
-Thats really all there is to say until I make some links
+## First Time User Tutorials
+[Installing](https://github.com/SSBDoppler/slippi-hud/wiki/Windows-install)
+
+[Launching the program](https://github.com/SSBDoppler/slippi-hud/wiki/Launching-the-program)
+
+[Connecting to Melee](https://github.com/SSBDoppler/slippi-hud/wiki/Connecting-to-Melee)
+
+[Displaying Overlay](https://github.com/SSBDoppler/slippi-hud/wiki/Showing-us-those-beautiful-overlay-magics)
+
+## Building your own HUD
+[Basic Structure](https://github.com/SSBDoppler/slippi-hud/wiki/Building-your-own-overlay)
+
+[Variables](https://github.com/SSBDoppler/slippi-hud/wiki/Variables-that-can-be-called)
