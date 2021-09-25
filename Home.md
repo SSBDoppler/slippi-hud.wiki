@@ -1,5 +1,9 @@
 # Welcome to the slippi-hud wiki!
 
+## Discord Server
+
+[SlippiHUD Discord](https://discord.gg/UGJtP6SNY7)
+
 ## First Time User Tutorials
 [Installing](https://github.com/SSBDoppler/slippi-hud/wiki/Windows-install)
 
