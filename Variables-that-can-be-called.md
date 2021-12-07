@@ -50,6 +50,8 @@ playerData[X].slippi.
    stockCountNow - number
    tag - string
    damage - number
+   display - string (slippi display name)
+   connect - string (slippi connect code)
    controller.
          mainStickX - number (-1 to 1)
          mainStickY - number (-1 to 1)
