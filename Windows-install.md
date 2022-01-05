@@ -30,7 +30,20 @@ Followed by a
 this will make the folder you install nodecg into
 
 Next
+
 `cd nodecg`
+
+You'll now need to create a `cfg` folder in the base `nodecg` directory
+
+`nodecg/cfg`
+
+create a file named `slippi-hud.json` in the cfg folder
+
+and enter
+`{
+	"hudTemplatePath": "elements/templates"
+}`
+
 CMD is now in nodecg (I used nodecj because I already have nodecg and you can't make a folder that already exists with mkdir)
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd2.png]]
 
@@ -43,14 +56,3 @@ followed by
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd3.png]]
 
 Now the node package is installed!
-
-Lastly you'll now need to create a `cfg` folder in the base `nodecg` directory
-
-`nodecg/cfg`
-
-create a file named `slippi-hud.json` in the cfg folder
-
-and enter
-`{
-	"hudTemplatePath": "elements/templates"
-}`
