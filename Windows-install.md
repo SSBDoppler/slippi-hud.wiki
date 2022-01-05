@@ -44,7 +44,8 @@ followed by
 
 Now the node package is installed!
 
-Lastly you'll now need to create a cfg folder in the base nodecg directory
+Lastly you'll now need to create a `cfg` folder in the base `nodecg` directory
+
 `nodecg/cfg`
 
 create a file named `slippi-hud.json` in the cfg folder
