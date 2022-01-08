@@ -18,3 +18,5 @@
 [Basic Structure](https://github.com/SSBDoppler/slippi-hud/wiki/Building-your-own-overlay)
 
 [Variables](https://github.com/SSBDoppler/slippi-hud/wiki/Variables-that-can-be-called)
+
+[True to Melee Damage Color](https://github.com/SSBDoppler/slippi-hud/wiki/True-to-Melee-Text-Color-Change-Based-on-Damage)
