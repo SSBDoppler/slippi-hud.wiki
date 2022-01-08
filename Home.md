@@ -20,3 +20,9 @@
 [Variables](https://github.com/SSBDoppler/slippi-hud/wiki/Variables-that-can-be-called)
 
 [True to Melee Damage Color](https://github.com/SSBDoppler/slippi-hud/wiki/True-to-Melee-Text-Color-Change-Based-on-Damage)
+
+## Slippi Unranked
+
+[Streamer HUD](https://github.com/SSBDoppler/slippi-hud/wiki/Using-the-Streamer-Overlay)
+
+[Remove HUD gecko code](https://github.com/SSBDoppler/slippi-hud/wiki/Hide-HUD-gecko-code)
