@@ -34,7 +34,7 @@ If you don't mind the % sign being the same size as the numbers
 ``` <div id=dmg class="damage" style=... >${this.playerData[0].slippi.damage}%</div> ```
 
 
-If you want it to be a different size, all you have to do is make a new <div>s for each and repeat the style equation, you can still embed it in the original if then statement, so that doesn't have to be repeated. 
+If you want it to be a different size, all you have to do is make a new ```<div>```s for each and repeat the style equation, you can still embed it in the original if then statement, so that doesn't have to be repeated. 
 
 Example of how that might look.
 
