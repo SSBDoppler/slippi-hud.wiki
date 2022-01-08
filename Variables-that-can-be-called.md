@@ -1,5 +1,5 @@
 # What this covers
-common variables you will find useful in making a overlay, check the schemas folders for additional useful information if you want to get more in-depth.
+common variables you will find useful in making a overlay, check the schemas folders for additional useful information if you want to get more in-depth or the debug overlay.
 
 ## Syntax
 ${this.playerData[X].zz.yy}
