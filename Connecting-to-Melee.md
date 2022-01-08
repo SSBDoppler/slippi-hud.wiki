@@ -4,7 +4,8 @@
 I reccomend the console mirroring option the slippi desktop program provides.
 
 Start the console mirror process. I heavily recommend using realtime mode, or else the HUD will get significantly ahead of the action. (which means hardlining your Wii and computer)
-I good tutorial if you don't know how to do this can be [found here](https://docs.google.com/document/d/1ezavBjqVGbVO8aqSa5EHfq7ZflrTCvezRYjOf51MOWg/edit)
+
+A good tutorial if you don't know how to do this can be [found here](https://docs.google.com/document/d/1ezavBjqVGbVO8aqSa5EHfq7ZflrTCvezRYjOf51MOWg/edit)
 
 Select Console Relay in the dashboard and enter the port the slippi desktop app gives you.
 
