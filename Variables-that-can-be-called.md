@@ -1,6 +1,8 @@
 # What this covers
 common variables you will find useful in making a overlay, check the schemas folders for additional useful information if you want to get more in-depth or the debug overlay.
 
+This [debug-template](https://github.com/SSBDoppler/slippi-hud/blob/master/graphics/elements/templates/debug-template.js) conveniently lists all these in the correct notation to work in the slippi-HUD. I recommend referencing it over this page.
+
 ## Syntax
 ${this.playerData[X].zz.yy}
 is used to call data that is assigned per player
