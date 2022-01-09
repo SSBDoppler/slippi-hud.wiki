@@ -1,6 +1,6 @@
 # Getting Started
 
-First you will need to create a new .js file in the graphics/elements/templates folder
+First you will need to create a new .js file in the ```nodecg/bundles/slippi-hud/graphics/elements/templates``` folder
 
 Then you'll need to either copy one of my existing js into it and edit it as you'd like it to look/work
 
