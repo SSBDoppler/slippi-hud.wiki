@@ -4,7 +4,7 @@ You'll want to start nodecg by navigating to the folder you installed NodeCG to 
 
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd4.png]]
 
-You will have to navigate to the folder nodecg is setup in and type nodecg start into cmd everytime you want to start up SlippiHUD. ( you can create a bat file so you don't have to use cmd, I will detail that later)
+You will have to navigate to the folder nodecg is setup in and type nodecg start into cmd everytime you want to start up SlippiHUD. Or you can create a [https://github.com/SSBDoppler/slippi-hud/wiki/Creating-a-bat-file](bat file)
 
 
 ## Accessing the dashboard
