@@ -6,7 +6,7 @@ First click graphics in the top right of your dashboard, then click copyurl next
 
 And finally, got to OBS and create a browser source and paste that URL into it, be sure to set the width and height of the webpage to 1920x1080.
 
-### First Time Users
+## First Time Users
 
 First time using SlippiHUD if you've not connected to a game of melee that generates slippi events, the HUD will throw an error and not display.
 
