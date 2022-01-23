@@ -1,0 +1,1 @@
+* First time using SlippiHUD if you've not connected to a game of melee that generates slippi events, the HUD will throw an error and not display.
