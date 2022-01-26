@@ -23,6 +23,10 @@
 
 [Input Display](https://github.com/SSBDoppler/slippi-hud/wiki/Buttons-Graphical-Element)
 
+## Production Uses of SlippiHUD Technology
+
+[Non-Hud Uses](https://github.com/SSBDoppler/slippi-hud/wiki/Additional-Graphical-Outputs)
+
 ## Slippi Unranked
 
 [Streamer HUD](https://github.com/SSBDoppler/slippi-hud/wiki/Using-the-Streamer-Overlay)
