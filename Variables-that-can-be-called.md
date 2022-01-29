@@ -80,6 +80,10 @@ playerData[X].slippi.
 ```
 this.playerData[X].score.score - number
 this.playerData[X].player.name - string
+this.playerData[X].player.sponsor
 this.generalData.tournament.name - string
 this.generalData.tournament.round - string
+this.generalData.tournament.bestOf - number
+this.generalData.tournament.commentators[X].id - number
+this.generalData.tournament.commentators[X].name - string
 ```
