@@ -32,3 +32,16 @@
 [Streamer HUD](https://github.com/SSBDoppler/slippi-hud/wiki/Using-the-Streamer-Overlay)
 
 [Remove HUD gecko code](https://github.com/SSBDoppler/slippi-hud/wiki/Hide-HUD-gecko-code)
+
+## Dashboard Elements
+[Slippi Connection](https://github.com/SSBDoppler/slippi-hud/wiki/Slippi-Connection)
+
+[Match Timer](https://github.com/SSBDoppler/slippi-hud/wiki/Match-Timer)
+
+[Templates](https://github.com/SSBDoppler/slippi-hud/wiki/Templates)
+
+[Tournament](https://github.com/SSBDoppler/slippi-hud/wiki/Tournament)
+
+[Player Info](https://github.com/SSBDoppler/slippi-hud/wiki/Player-Info)
+
+[OBS Connection](https://github.com/SSBDoppler/slippi-hud/wiki/OBS-Connection) Not Yet Released
