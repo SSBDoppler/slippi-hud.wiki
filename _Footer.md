@@ -1,0 +1,1 @@
+SlippiHUD does not currently work with online spectating or replays
