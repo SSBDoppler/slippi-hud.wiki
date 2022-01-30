@@ -25,7 +25,7 @@
 
 ## Production Uses of SlippiHUD Technology
 
-[Non-Hud Uses](https://github.com/SSBDoppler/slippi-hud/wiki/Additional-Graphical-Outputs)
+[Making Additional Graphical Outputs](https://github.com/SSBDoppler/slippi-hud/wiki/Making-Additional-Graphical-Outputs)
 
 ## Slippi Unranked
 
