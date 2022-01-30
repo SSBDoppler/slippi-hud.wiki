@@ -15,4 +15,4 @@ This scene is meant to include an AV capture card in the lower right to show off
 ## Templates
 How these interact with the templates function of SlippiHUD is they got their own folders for their templates. ``` \slippi-hud\graphics\elements\wait ``` for the wait.html and ```\slippi-hud\graphics\elements\handwarmer``` for handwarmer.html 
 
-I only included a slippi-hud-template.js in each folder. If you want it work with other templates, just copy and rename them in there respective folders to match whatever template you're using for slippi-hud. Current options for mix and matching mean renaming everything to the same name.
+All of them are the same currently, templates will throw an error if you try to use a template that doesn't exist for that input that will need to be cleared for it to display any other template.
