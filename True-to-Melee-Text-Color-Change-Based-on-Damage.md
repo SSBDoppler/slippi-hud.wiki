@@ -39,7 +39,7 @@ If you want it to be a different size, all you have to do is make a new ```<div>
 Example of how that might look.
 
 
-``` <div id=dmg class="damage" style=... ><div=percent>${this.playerData[0].slippi.damage}</div><div id=symbol>%</div></div> ```
+``` <div id=dmg class="damage" style=... ><span id=percent>${this.playerData[0].slippi.damage}</span><span id=symbol>%</span></div> ```
 
 
 text-color math, since we're using rgb to determine the color.
