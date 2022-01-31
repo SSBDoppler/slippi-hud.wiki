@@ -16,6 +16,7 @@ Auto Switch scene checkbox, lets you control OBS Manually when unchecked or let 
 
 ## Scenes SlippiHUD can switch too
 Currently the scenes are hardcoded, this may change in the future
+
 ![](https://i.imgur.com/5MooLOb.png)
 
 There are 5 main scenes SlippiHUD can switch to, Handwarmer, Tournament, Game End, Set End, and Wait. These should be the names of your scenes, because of aforementioned hard coding.
