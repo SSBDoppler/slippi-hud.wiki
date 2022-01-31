@@ -48,4 +48,4 @@ Followed with
 
 `nodecg defaultconfig slippi-hud`
 
-Now the node package is installed and ready to start!
+Now the node package is installed and ready to start! (Don't close cmd, you still need it to run the program.)
