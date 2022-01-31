@@ -23,6 +23,8 @@
 
 [Input Display](https://github.com/SSBDoppler/slippi-hud/wiki/Buttons-Graphical-Element)
 
+[Ideas for Sponsor Data](https://github.com/SSBDoppler/slippi-hud/wiki/Sponsors)
+
 ## Production Uses of SlippiHUD Technology
 
 [New Graphical Outputs](https://github.com/SSBDoppler/slippi-hud/wiki/Non-HUD-graphics)
