@@ -40,7 +40,7 @@ If a scene does not exist OBS, OBS will revert to the last Valid Scene and throw
 If you want a scene not included in the slippihud feature set, you can still swap to it manually in OBS, slippi hud will throw a error message in the CMD window and the drop down will show a blank scene.
 
 ## Advanced Configuration
-configschema.json and cfg/slippi-hud.json should match, and are currently set
+ cfg/slippi-hud.json is by default set to
 ```
     "obs": {
         "scenes": {
