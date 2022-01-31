@@ -33,12 +33,6 @@ Next
 
 `cd nodecg`
 
-You'll now need to create a `cfg` folder in the base `nodecg` directory
-
-`nodecg/cfg`
-
-Remember this for later!
-
 CMD is now in nodecg (I used nodecj because I already have nodecg and you can't make a folder that already exists with mkdir)
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd2.png]]
 
@@ -50,6 +44,8 @@ followed by
 
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd3.png]]
 
-Now the node package is installed!
+Followed with
 
-To configure slippiHUD so it works you'll need to copy the ```configureschema.json``` from ```bundles\slippi-hud ``` and copy it into the ```nodecg\cfg``` folder you made and rename it to ``` slippi-hud.json ```
+`nodecg defaultconfig slippi-hud`
+
+Now the node package is installed and ready to start!
