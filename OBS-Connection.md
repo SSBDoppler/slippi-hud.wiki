@@ -37,3 +37,29 @@ If no game is being played, and X seconds after a game ended SlippiHUD will dire
 If a scene does not exist OBS, OBS will revert to the last Valid Scene and throw an error message in the CMD window.
 
 If you want a scene not included in the slippihud feature set, you can still swap to it manually in OBS, slippi hud will throw a error message in the CMD window and the drop down will show a blank scene.
+
+## Advanced Configuration
+configschema.json and cfg/slippi-hud.json should match, and are currently set
+```
+    "obs": {
+        "scenes": {
+            "Handwarmer": {
+                "delay": 0
+            },
+            "Tournament": {
+                "delay": 0
+            },
+            "Game End": {
+                "delay": 1
+            },
+            "Set End": {
+                "delay": 1
+            },
+            "Wait": {
+                "delay": 0
+            }
+        }
+    }
+
+```
+delay is how many seconds it takes to activate once conditions are met. you can customize these values however you see fit.
