@@ -1,6 +1,6 @@
 ## New Graphics Outputs
 
-With the coming of OBS control being built into slippiHUD I have made 2 new Overlay outputs called Wait and Handwarmers. They're currently super basic, I plan to make them nicer in the future.
+I have made 2 new Overlay outputs called Wait and Handwarmers. They're currently super basic, I plan to make them nicer in the future. Meant to be used in conjunction with OBS integration.
 
 ## Handwarmer
 ![](https://i.imgur.com/7mOuhaw.png)
