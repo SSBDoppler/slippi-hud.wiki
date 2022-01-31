@@ -46,4 +46,4 @@
 
 [Player Info](https://github.com/SSBDoppler/slippi-hud/wiki/Player-Info)
 
-[OBS Connection](https://github.com/SSBDoppler/slippi-hud/wiki/OBS-Connection) Not Yet Released
+[OBS Connection](https://github.com/SSBDoppler/slippi-hud/wiki/OBS-Connection)
