@@ -1,4 +1,4 @@
-## Feature coming SoonTM
+## OBS Websockets
 
 ![](https://i.imgur.com/RjUbd0i.png)
 
