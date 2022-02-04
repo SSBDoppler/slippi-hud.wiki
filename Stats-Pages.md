@@ -8,33 +8,33 @@ You can call stats from
 
 The Stats you can call are:
 
-`  OPENINGS_PER_KILL = "opk"
+`  OPENINGS_PER_KILL = "opk"`
 
-  DAMAGE_PER_OPENING = "dpo"
+`  DAMAGE_PER_OPENING = "dpo"
 
-  NEUTRAL_WINS = "nw"
+`  NEUTRAL_WINS = "nw"`
 
-  KILL_MOVES = "mckm"
+`  KILL_MOVES = "mckm"`
 
-  NEUTRAL_OPENER_MOVES = "mcno"
+`  NEUTRAL_OPENER_MOVES = "mcno"`
 
-  INPUTS_PER_MINUTE = "ipm"
+`  INPUTS_PER_MINUTE = "ipm"`
 
-  AVG_KILL_PERCENT = "akp"
+`  AVG_KILL_PERCENT = "akp"`
 
-  DAMAGE_DONE = "tdd"
+`  DAMAGE_DONE = "tdd"`
 
-  EARLY_KILLS = "ek"
+`  EARLY_KILLS = "ek"`
 
-  LATE_DEATHS = "ld"
+`  LATE_DEATHS = "ld"`
 
-  SELF_DESTRUCTS = "sd"
+`  SELF_DESTRUCTS = "sd"`
 
-  HIGH_DAMAGE_PUNISHES = "hdp"
+`  HIGH_DAMAGE_PUNISHES = "hdp"`
 
-  FIRST_BLOOD = "fb"
+`  FIRST_BLOOD = "fb"`
 
-  L_CANCEL = "lc"`
+`  L_CANCEL = "lc"`
 
 Example Call for Low Port
 `this.statData.latestGame.mckm1`
