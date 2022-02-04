@@ -5,6 +5,7 @@ Left player being index 0 and whatever you want to call yourself.
 Right player to index 1 and your connect code.
 
 Index 0 has been replaced with Port Lower
+
 Index 1 has been replaced with Port Higher
 
 Once connected to dolphin, the overlay should automatically detect what port you are and set the overlay accordingly. 
