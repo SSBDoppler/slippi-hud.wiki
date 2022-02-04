@@ -10,7 +10,7 @@ The Stats you can call are:
 
 `  OPENINGS_PER_KILL = "opk"`
 
-`  DAMAGE_PER_OPENING = "dpo"
+`  DAMAGE_PER_OPENING = "dpo"`
 
 `  NEUTRAL_WINS = "nw"`
 
