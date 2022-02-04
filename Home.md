@@ -31,6 +31,8 @@
 
 [Making Additional Graphical Outputs](https://github.com/SSBDoppler/slippi-hud/wiki/Making-Additional-Graphical-Outputs)
 
+[Post Game and Post Set Stats](https://github.com/SSBDoppler/slippi-hud/wiki/Stats-Pages)
+
 ## Slippi Unranked
 
 [Streamer HUD](https://github.com/SSBDoppler/slippi-hud/wiki/Using-the-Streamer-Overlay)
