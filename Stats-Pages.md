@@ -7,8 +7,8 @@ You can call stats from
 `this.statData.latestSet.` is cumulative stats from X finished games, set by the Best Of option on the dashboard.
 
 The Stats you can call are:
-`
-  OPENINGS_PER_KILL = "opk"
+
+`  OPENINGS_PER_KILL = "opk"
 
   DAMAGE_PER_OPENING = "dpo"
 
