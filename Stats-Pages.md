@@ -6,7 +6,7 @@ You can call stats from
 
 `this.statData.latestSet.` is cumulative stats from X finished games, set by the Best Of option on the dashboard.
 
-The Stats you can call are:
+The Stats you can call are:`
   OPENINGS_PER_KILL = "opk"
   DAMAGE_PER_OPENING = "dpo"
   NEUTRAL_WINS = "nw"
@@ -20,7 +20,7 @@ The Stats you can call are:
   SELF_DESTRUCTS = "sd"
   HIGH_DAMAGE_PUNISHES = "hdp"
   FIRST_BLOOD = "fb"
-  L_CANCEL = "lc"
+  L_CANCEL = "lc"`
 
 Example Call for Low Port
 `this.statData.latestGame.mckm1`
