@@ -6,34 +6,51 @@ You can call stats from
 
 `this.statData.latestSet.` is cumulative stats from X finished games, set by the Best Of option on the dashboard.
 
-The Stats you can call are:`
+The Stats you can call are:
+`
   OPENINGS_PER_KILL = "opk"
+
   DAMAGE_PER_OPENING = "dpo"
+
   NEUTRAL_WINS = "nw"
+
   KILL_MOVES = "mckm"
+
   NEUTRAL_OPENER_MOVES = "mcno"
+
   INPUTS_PER_MINUTE = "ipm"
+
   AVG_KILL_PERCENT = "akp"
+
   DAMAGE_DONE = "tdd"
+
   EARLY_KILLS = "ek"
+
   LATE_DEATHS = "ld"
+
   SELF_DESTRUCTS = "sd"
+
   HIGH_DAMAGE_PUNISHES = "hdp"
+
   FIRST_BLOOD = "fb"
+
   L_CANCEL = "lc"`
 
 Example Call for Low Port
 `this.statData.latestGame.mckm1`
 
 Example Call for High Port
+
 `this.statData.latestGame.mckm2`
 
 You can also call
+
 `this.statData.latestSet.gt` which will tell you how many games were played in the last full set.
 
 `this.statData.latestSet.g#` will give you a output of the called games main data.
 
 For Example
+
 `this.statData.latestSet.g1` will give you the result `2,0:14,0,White,loser,5,Default,winner`
 
 2 is the stageID
