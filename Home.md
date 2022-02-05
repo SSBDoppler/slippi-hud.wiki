@@ -51,3 +51,7 @@
 [Player Info](https://github.com/SSBDoppler/slippi-hud/wiki/Player-Info)
 
 [OBS Connection](https://github.com/SSBDoppler/slippi-hud/wiki/OBS-Connection)
+
+## Advanced Information
+
+[Config File](https://github.com/SSBDoppler/slippi-hud/wiki/Configuration-Information)
