@@ -1,6 +1,15 @@
 ## Overview
 Now thanks to the new and improved configschema.json, we generate a proper cfg file by running `nodecg defaultconfig slippi-hud` But you may be wondering what it does and this page is here to answer some questions. I've touched a little bit on it in the OBS page but I'm going to cover the whole thing here as well.
 
+## Startgg API
+`  "api": {
+    "startgg": {
+      "key": "API TOKEN HERE"
+    }
+  },`
+
+where you put the api token you get from the start.gg page
+
 ## Templates
 
 ` "hudTemplatePath": "elements/templates" ` tells SlippiHUD where to look for the default templates in the template selector dashboard window.
