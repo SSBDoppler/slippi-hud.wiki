@@ -1,10 +1,10 @@
 ## Enabling in the CFG
-![](https://imgur.com/1V04Fkq)
+[[https://imgur.com/1V04Fkq.png]]
 
 in the `nodecg/cfg/slippi-hud.json` you can add your api token you get from the start.gg page to enable start.gg integration with SlippiHUD
 
 ## Dashboard Usage
-![](https://imgur.com/Dsg146t)
+![](https://imgur.com/Dsg146t.png)
 
 Use the check box to turn auto-updating on and off.
 
