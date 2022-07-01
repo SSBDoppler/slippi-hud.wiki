@@ -13,3 +13,5 @@ Use the check box to turn auto-updating on and off.
 you put the tournament slug or the whole URL in the top box to select your tournament
 
 then select the stream queue you want to automatically update the stream for you. 
+
+The SlippiHUD will update playername, pronouns, sponsors, Tournament name, and Tournament Round to match the data from the Active Game in the streamer Queue.
