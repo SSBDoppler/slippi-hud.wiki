@@ -1,3 +1,5 @@
+This is currently in Beta and it does some silly things that will be ironed out later.
+
 ## Enabling in the CFG
 [[https://imgur.com/1V04Fkq.png]]
 
