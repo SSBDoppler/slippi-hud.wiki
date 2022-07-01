@@ -52,6 +52,8 @@
 
 [OBS Connection](https://github.com/SSBDoppler/slippi-hud/wiki/OBS-Connection)
 
+[Start.gg API](https://github.com/SSBDoppler/slippi-hud/wiki/Start.gg-API)
+
 ## Advanced Information
 
 [Config File](https://github.com/SSBDoppler/slippi-hud/wiki/Configuration-Information)
