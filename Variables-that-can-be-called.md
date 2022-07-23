@@ -26,6 +26,7 @@ generalData.slippi.
       started - boolean
       finished - boolean
       elapsedFrames - number
+      isTeams -boolean
       timer.
          minutes - number
          seconds - number
@@ -80,10 +81,12 @@ playerData[X].slippi.
 ```
 this.playerData[X].score.score - number
 this.playerData[X].player.name - string
-this.playerData[X].player.sponsor
+this.playerData[X].player.sponsor - string
+this.playerData[X].player.pronouns - string
 this.generalData.tournament.name - string
 this.generalData.tournament.round - string
 this.generalData.tournament.bestOf - number
 this.generalData.tournament.commentators[X].id - number
 this.generalData.tournament.commentators[X].name - string
+this.generalData.tournament.commentators[X].info - string
 ```
