@@ -18,10 +18,10 @@ It'll look a little something like this on the inside.
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
-	<title>LSGSD</title>
+	<title>Slippi HUD</title>
 	<link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css?family=Roboto+Mono&display=swap" rel="stylesheet">
-	<script type="module" src="elements/LSGSD/LSGSD.js"></script>
+	<script type="module" src="elements/slippi-hud.js"></script>
 	<style>
 	</style>
 	
@@ -42,152 +42,15 @@ It'll look a little something like this on the inside.
 	</custom-style>
 </head>
 <body>
-	<test-hud></test-hud>
+	<slippi-hud graphic="LSGSD"></slippi-hud>
 </body>
 </html>
 
 ```
 ## Making JS files
-If you compare to the current SlippiHUD.html you'll notice I changed the src to point to a different "module" .js file. If you use the same one as SlippiHUD.html you'll just have two webpages that do the exact same thing.
+If you compare to the current tournament.html you'll notice I changed the slippi-hud graphic to point to a different "folder" directory. If you use the same one as tournament.html you'll just have two webpages that do the exact same thing.
 
-Now you'll create that LSGSD.js after creating a LSGSD folder inside the elements folder. It should look like this.
-
-```
-import { LitElement } from 'lit';
-import { customElement, property } from 'lit/decorators.js';
-
-import { style, template } from './test-hud-template.js';
-
-//Replicants
-const slippi = nodecg.Replicant('slippi');
-const players = nodecg.Replicant('players');
-const tournament = nodecg.Replicant('tournament');
-
-export class TestHud extends LitElement {
-
-	static get styles() {
-		return style.call(this);
-	}
-
-	static get properties() {
-		return {
-			generalData: { type: Object },
-			playerData: { type: Array }
-		}
-	}
-
-	render() {
-		return template.call(this);
-	}
-
-	constructor() {
-
-		super();
-
-		this.generalData = {
-			tournament: {},
-			slippi: {}
-		};
-
-		this.playerData = [];
-		
-		const replicants =
-			[
-				slippi,
-				players,
-				tournament
-			];
-
-		let numDeclared = 0;
-		replicants.forEach(replicant => {
-			replicant.once('change', () => {
-				numDeclared++;
-
-				// Start the loop once all replicants are declared
-				if (numDeclared >= replicants.length) {
-
-					slippi.on('change', (newVal, oldVal) => {
-
-						if (!newVal)
-							return;
-
-						this.updateSlippiData(newVal);
-						this.requestUpdate();
-					});
-
-					players.on('change', (newVal, oldVal) => {
-
-						if (!newVal)
-							return;
-
-						this.checkPlayerCount(newVal.length);
-
-						for (let player of newVal) {
-							this.playerData[player.id].player = JSON.parse(JSON.stringify(player));
-						}
-
-						//Need to update slippi data in case the assignment index changed
-						this.updateSlippiData(slippi.value);
-
-						this.requestUpdate();
-					});
-
-					tournament.on('change', (newVal, oldVal) => {
-
-						if (!newVal)
-							return;
-
-						this.checkPlayerCount(newVal.scores.length);
-
-						this.generalData.tournament = JSON.parse(JSON.stringify(newVal));
-
-						for (let i = 0; i < players.value.length; i++) {
-							this.playerData[players.value[i].slippiIndex].score = JSON.parse(JSON.stringify(newVal.scores[i]));
-						}
-
-						this.requestUpdate();
-					});
-				}
-			});
-		});
-
-	}
-
-	updateSlippiData(newVal) {
-
-		this.checkPlayerCount(newVal.playerInfo.length);
-
-		this.generalData.slippi = JSON.parse(JSON.stringify(newVal.gameInfo));
-
-		for (let i = 0; i < players.value.length; i++) {
-			let player = players.value[i];
-			this.playerData[i].slippi = JSON.parse(JSON.stringify(newVal.playerInfo[player.slippiIndex]));
-		}
-	}
-
-	checkPlayerCount(count) {
-
-		if (this.playerData.length < count) {
-
-			for (let i = this.playerData.length; i < count; i++) {
-
-				let dataObject = {
-					player: {},
-					slippi: {},
-					score: {}
-				};
-
-				this.playerData.push(dataObject);
-			}
-		}
-	}
-}
-
-customElements.define('test-hud', TestHud);
-
-```
-
-This ``` import { style, template } from './LSGSD-template.js'; ``` Points to your template .JS you'll use to generate the webpage.
+Now you'll create a new template that matches the name of the template you want to use this new screen with, in the a LSGSD folder you just created, inside the elements folder. It should look like any other template.js.
 
 ## Making the Template
 
@@ -195,21 +58,45 @@ This is basically the same as the [Building your own Overlay](https://github.com
 
 ## Starting UP NODECG
 
-So if you started Node attempting to see your output, you may notice NodeCG now throws an error. This is because you LSGSD.html is an unexpected output. You'll need to add it to the package.json in the slippiHUD root folder
+So if you started Node attempting to see your output, you may notice NodeCG now throws an error. This is because you LSGSD.html is an unexpected output. You'll need to add it to the package.json in the slippi-HUD root folder
 
 At the end of of package.json should look similar to this.
 ```
     "graphics": [
       {
-        "file": "slippiHUD.html",
+        "file": "Tournament.html",
         "width": 1920,
         "height": 1080,
         "singleInstance": false
       },
-	   {
-        "file": "LSGSD.html",
+      {
+        "file": "Handwarmer.html",
         "width": 1920,
         "height": 1080,
+        "singleInstance": false
+      },
+      {
+        "file": "Wait.html",
+        "width": 1920,
+        "height": 1080,
+        "singleInstance": false
+      },
+      {
+        "file": "gameEnd.html",
+        "width": 1920,
+        "height": 1080,
+        "singleInstance": false
+      },
+      {
+        "file": "setEnd.html",
+        "width": 1920,
+        "height": 1080,
+        "singleInstance": false
+      },
+      {
+        "file": "LSGSD.html",
+        "width": 1080,
+        "height": 1920,
         "singleInstance": false
       }
     ]
