@@ -42,25 +42,31 @@ If you want a scene not included in the slippihud feature set, you can still swa
 ## Advanced Configuration
  cfg/slippi-hud.json is by default set to
 ```
-    "obs": {
-        "scenes": {
-            "Handwarmer": {
-                "delay": 0
-            },
-            "Tournament": {
-                "delay": 0
-            },
-            "Game End": {
-                "delay": 1
-            },
-            "Set End": {
-                "delay": 1
-            },
-            "Wait": {
-                "delay": 0
-            }
-        }
+  "obs": {
+    "scenes": {
+      "Handwarmer": {
+        "autoSwitch": true,
+        "delay": 0
+      },
+      "Tournament": {
+        "autoSwitch": true,
+        "delay": 0
+      },
+      "Game End": {
+        "autoSwitch": true,
+        "delay": 1
+      },
+      "Set End": {
+        "autoSwitch": true,
+        "delay": 1
+      },
+      "Wait": {
+        "autoSwitch": true,
+        "delay": 0
+      }
     }
+  }
 
 ```
 delay is how many seconds it takes to activate once conditions are met. you can customize these values however you see fit.
+autoswitch controls whether OBS will switch to that scene when conditions are met.
