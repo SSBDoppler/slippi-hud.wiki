@@ -37,23 +37,31 @@ Because of stats, we decided to create our own slp files for slippiHUD stat calc
   ]` is also all the non-standard stats that you can call with the Stats graphics. My stats graphic is just a rebase of [Slippi Stats by Vince AU](https://github.com/vinceau/slippi-stats) to work in nodecg instead of as a stand alone react application. His is way easier to customize and already looks amazing, but I wanted it slippiHUD to be a one stop shop for your streaming needs.
 
 ## OBS
-`  "obs": {
+```
+"obs": {
     "scenes": {
       "Handwarmer": {
+        "autoSwitch": true,
         "delay": 0
       },
       "Tournament": {
+        "autoSwitch": true,
         "delay": 0
       },
       "Game End": {
+        "autoSwitch": true,
         "delay": 1
       },
       "Set End": {
+        "autoSwitch": true,
         "delay": 1
       },
       "Wait": {
+        "autoSwitch": true,
         "delay": 0
       }
-    }`
+    }
+  }
+```
 
-these are the default settings. `delay` is how many seconds it takes from when conditions are met to switching to the correct scene.
+these are the default settings. `delay` is how many seconds it takes from when conditions are met to switching to the correct scene. `autoswitch` false will result in OBS not auto-switching to that scene when it otherwise would have.
