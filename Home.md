@@ -57,3 +57,5 @@
 ## Advanced Information
 
 [Config File](https://github.com/SSBDoppler/slippi-hud/wiki/Configuration-Information)
+
+[Steam Deck](https://github.com/SSBDoppler/slippi-hud/wiki/Steam-Deck)
