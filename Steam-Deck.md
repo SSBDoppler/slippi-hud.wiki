@@ -2,7 +2,7 @@ Fun Fact, it turns out you can console mirror at 720p with the steam deck.
 
 Disclaimer: I wrote this on my phone without my steam deck present, Double check that it's correct before executing the terminal commands.
 
-### Getting melee working
+# Getting melee working
 
 Go into desktop mode (mouse and keyboard will be required)
 
@@ -15,20 +15,21 @@ Get an appimage launcher from the steam deck software store.
 Configure dolphin to Vulkan and set the internal resolution to 2x. Find an audio driver option that works for you, default crackled for me.
 
 
-### Installing OBS
+# Installing OBS
 
 Go to the software store, search OBS.
 
 First Get OBS and then get the websocket 4.9 compatibility package.
 
-# Optional to add game capture to OBS
-And get Flatseal software store and open it.
+### Optional to add game capture to OBS
+
+Install Flatseal from the software store and open it.
 
 Use Flatseal to add an env variable to OBS
 
     OBS_USE_EGL=1
 
-# OBS encoding settings
+### OBS encoding settings
 
 OBS > Settings > Output
 
@@ -42,7 +43,7 @@ Keyframe 0
 
 You'll also want a 720p canvas and stream output and set 60fps
 
-## Node and Nodecg
+# Node and Nodecg
 
 Here's the hardest part of the install, and you may have to re-install node after each system update.
 
