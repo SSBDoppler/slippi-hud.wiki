@@ -86,6 +86,8 @@ Then set a password (nothing will show in the console as you type, so don't mess
 
 ```sudo steamos-readonly enable```
 
+The dangerous part is now over.
+
 #### Installing SlippiHUD
 
 Pretty much the same as the windows install after this point. 
