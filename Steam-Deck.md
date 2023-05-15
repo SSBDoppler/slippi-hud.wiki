@@ -43,6 +43,8 @@ Keyframe 0
 
 You'll also want a 720p canvas and stream output and set 60fps
 
+# Everything after this point is exclusively for SlippiHUD, don't do this if you aren't using SlippiHUD.
+
 # Node and Nodecg
 
 Here's the hardest part of the install, and you may have to re-install node after each system update.
