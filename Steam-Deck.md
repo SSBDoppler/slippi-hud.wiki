@@ -21,7 +21,7 @@ Go to the software store, search OBS.
 
 First Get OBS and then get the websocket 4.9 compatibility package.
 
-### Optional to add game capture to OBS
+### Optional, appears to improve vaapi encoding
 
 Install Flatseal from the software store and open it.
 
