@@ -59,3 +59,5 @@
 [Config File](https://github.com/SSBDoppler/slippi-hud/wiki/Configuration-Information)
 
 [Steam Deck](https://github.com/SSBDoppler/slippi-hud/wiki/Steam-Deck)
+
+[Slippi-HUD.js Extension](https://github.com/SSBDoppler/slippi-hud/wiki/Slippi%E2%80%90HUD.js-extension)
