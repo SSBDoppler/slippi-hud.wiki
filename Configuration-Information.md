@@ -65,3 +65,16 @@ Because of stats, we decided to create our own slp files for slippiHUD stat calc
 ```
 
 these are the default settings. `delay` is how many seconds it takes from when conditions are met to switching to the correct scene. `autoswitch` false will result in OBS not auto-switching to that scene when it otherwise would have.
+
+## Automate scoring toggle
+
+```		"automateAutoScoreToggle": {
+			"type": "boolean",
+			"default": false
+		}
+```
+
+by default is set to false. 
+When set to true, SlippiHUD will automatically set itself to handwarmer mode after a set ends. 
+Additionally, SlippiHUD will allow one game to be played in handwarmer mode before auto switching to tournament mode after that game concludes.
+This feature was not as helpful as intended, players are fickle beasts.
