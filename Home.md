@@ -33,12 +33,6 @@
 
 [Post Game and Post Set Stats](https://github.com/SSBDoppler/slippi-hud/wiki/Stats-Pages)
 
-## Slippi Unranked
-
-[Streamer HUD](https://github.com/SSBDoppler/slippi-hud/wiki/Using-the-Streamer-Overlay)
-
-[Remove HUD gecko code](https://github.com/SSBDoppler/slippi-hud/wiki/Hide-HUD-gecko-code)
-
 ## Dashboard Elements
 [Slippi Connection](https://github.com/SSBDoppler/slippi-hud/wiki/Slippi-Connection)
 
@@ -61,3 +55,9 @@
 [Steam Deck](https://github.com/SSBDoppler/slippi-hud/wiki/Steam-Deck)
 
 [Slippi-HUD.js Extension](https://github.com/SSBDoppler/slippi-hud/wiki/Slippi%E2%80%90HUD.js-extension)
+
+## Slippi Unranked
+
+[Streamer HUD](https://github.com/SSBDoppler/slippi-hud/wiki/Using-the-Streamer-Overlay)
+
+[Remove HUD gecko code](https://github.com/SSBDoppler/slippi-hud/wiki/Hide-HUD-gecko-code)
