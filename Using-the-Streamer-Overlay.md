@@ -1,3 +1,5 @@
+This is no longer supported, but it would be fairly easy to recreate if you wanted.
+
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/streamer.png]]
 
 Setup your player data similar to how mine is setup. 
