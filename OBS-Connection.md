@@ -1,5 +1,5 @@
 ##### Note to OBS V28 and newer users
-SlippiHUD OBS-websockets run on version 4.9 which is not natively supported on OBS v28, you can either downgrade to OBS v27 or install [this plugin](https://github.com/obsproject/obs-websocket/releases) which adds websockets 4.9 to OBS v28
+SlippiHUD OBS-websockets now runs on Websockets 5.x
 
 ## OBS Websockets
 
