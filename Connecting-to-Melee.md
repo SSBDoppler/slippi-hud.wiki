@@ -7,7 +7,9 @@ Start the console mirror process. I heavily recommend using realtime mode, or el
 
 A good tutorial if you don't know how to do this can be [found here](https://docs.google.com/document/d/1ezavBjqVGbVO8aqSa5EHfq7ZflrTCvezRYjOf51MOWg/edit)
 
-Select Console Relay in the dashboard and enter the port the slippi desktop app gives you.
+Select Console Relay in the dashboard and enter the port the slippi desktop app gives you. 
+
+You can also now just dropdown dolphin, connect, which will normalize the lag, but you'll probably add a couple frames vs the relay but you couldn't get super far ahead either. There's pros and cons, find what works best for you.
 
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/slippi.png]]
 
