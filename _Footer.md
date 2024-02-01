@@ -1,1 +1,1 @@
-SlippiHUD does not currently work with online spectating or replays
+As of Slippi Playback 3.4.0, SlippiHUD now works with Online Spectating and Replays.
