@@ -21,6 +21,8 @@
 
 [True to Melee Damage Color](https://github.com/SSBDoppler/slippi-hud/wiki/True-to-Melee-Text-Color-Change-Based-on-Damage)
 
+[Close to Melee port and team colors](https://github.com/SSBDoppler/slippi-hud/wiki/Close-to-Melee-port-colors-using-Hue-Rotate-from-Melee-red)
+
 [Input Display](https://github.com/SSBDoppler/slippi-hud/wiki/Buttons-Graphical-Element)
 
 [Sponsor Data](https://github.com/SSBDoppler/slippi-hud/wiki/Sponsors)
