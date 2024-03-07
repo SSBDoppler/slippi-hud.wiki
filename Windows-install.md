@@ -2,6 +2,9 @@
 To get started you should probably head over and [install node](https://nodejs.org)
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/node.png]]
 
+Nodecg 2.2 (which this project needs) currently requires on of these 3 node versions
+```16.13.0 || 18.12.0 || 20.9.0```
+
 Click that button and run the nodejs installer.
 
 Next you'll want to install nodecg. I reccomend using command line for this part. Its the easiest option.
