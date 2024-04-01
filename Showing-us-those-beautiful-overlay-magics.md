@@ -4,8 +4,6 @@ First time using SlippiHUD if you've not connected to a game of melee that gener
 
 You should connect to a live game on slippi dolphin or console relay and finish it. 
 
-SlippiHUD does not currently work with replays or spectate/broadcast games.
-
 ## Getting it on stream
 now that you're connected to melee, lets get this beautiful art on screen
 
