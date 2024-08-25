@@ -41,8 +41,8 @@ Next
 CMD is now in nodecg (I used nodecj because I already have nodecg and you can't make a folder that already exists with mkdir)
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd2.png]]
 
-you'll now want to 
-`nodecg setup`
+you'll now want to (currently nodecg-cli fails to install 2.x builds due to a dependency update)
+`nodecg setup 1.9.0`
 
 followed by
 `nodecg install SSBDoppler/slippi-hud`
