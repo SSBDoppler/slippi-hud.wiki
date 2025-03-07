@@ -20,7 +20,7 @@ You should see something like this
 What I and the nodecg website recommend is using nodecg cli for the rest of the install, it's quick and basically painless.
 
 First you'll type into the CMD
-`npm install --global nodecg-cli`
+`npm install --global nodecg`
 Setting the global tag saves so much hassel.
 
 Next you'll navigate to the folder you want to install nodecg in. I reccomend d: drive.
