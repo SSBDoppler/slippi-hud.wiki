@@ -107,6 +107,3 @@ I recommend installing it to Documents
 ```nodecg install SSBDoppler/slippi-hud```
 
 ```nodecg defaultconfig slippi-hud```
-
-
-If images aren't loading odds are its because of miss matched letter cases, I may fix this in the future, who knows.
