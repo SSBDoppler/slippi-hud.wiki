@@ -78,9 +78,9 @@ Then set a password (nothing will show in the console as you type, so don't mess
 
 ```sudo ln -s /home/deck/Documents/node-v18.16.0-linux-x64/bin/npm /usr/bin/npm```
 
-#### Installing NodeCG-cli
+#### Installing NodeCG Client
 
-```npm install --global nodecg-cli```
+```npm install --global nodecg```
 
 ```sudo ln -s /home/deck/Documents/node-v18.16.0-linux-x64/bin/nodecg /usr/bin/nodecg```
 
@@ -102,7 +102,7 @@ I recommend installing it to Documents
 
 ```cd nodecg```
 
-```nodecg setup 1.8.1```
+```nodecg setup```
 
 ```nodecg install SSBDoppler/slippi-hud```
 
