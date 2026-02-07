@@ -42,7 +42,7 @@ CMD is now in nodecg (I used nodecj because I already have nodecg and you can't 
 [[https://github.com/SSBDoppler/slippi-hud/blob/master/tut/cmd2.png]]
 
 you'll now want to (currently nodecg-cli fails to install 2.x builds due to a dependency update)
-`nodecg setup`
+`nodecg setup 2.6.1`
 
 followed by
 `nodecg install SSBDoppler/slippi-hud`
