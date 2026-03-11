@@ -1,12 +1,67 @@
 ## Overview
-Now thanks to the new and improved configschema.json, we generate a proper cfg file by running `nodecg defaultconfig slippi-hud` But you may be wondering what it does and this page is here to answer some questions. I've touched a little bit on it in the OBS page but I'm going to cover the whole thing here as well.
+~~Now thanks to the new and improved configschema.json, we generate a proper cfg file by running -nodecg defaultconfig slippi-hud- But you may be wondering what it does and this page is here to answer some questions. I've touched a little bit on it in the OBS page but I'm going to cover the whole thing here as well.~~
+
+Nodecg broke this in 2025, just now noticed. Should be able to fix it once I figure out the new syntax it wants. Just copy and replace nodecg/cfg/slippi-hud.json with the following code block in the meantime.
+
+***
+Here's what a correctly generated file should look like.
+```
+{
+  "automateAutoScoreToggle": false,
+  "api": {
+    "startgg": {
+      "key": ""
+    }
+  },
+  "hudTemplatePath": "elements/templates",
+  "slpDumpPath": {
+    "inBundle": true,
+    "path": "slpDumps"
+  },
+  "obs": {
+    "scenes": {
+      "Handwarmer": {
+        "autoSwitch": true,
+        "delay": 0
+      },
+      "Tournament": {
+        "autoSwitch": true,
+        "delay": 0
+      },
+      "Game End": {
+        "autoSwitch": true,
+        "delay": 1
+      },
+      "Set End": {
+        "autoSwitch": true,
+        "delay": 1
+      },
+      "Wait": {
+        "autoSwitch": true,
+        "delay": 0
+      }
+    }
+  },
+  "extraStats": [
+    "ipm",
+    "dpo",
+    "lc",
+    "fb",
+    "ek",
+    "ld",
+    "sd",
+    "hdp"
+  ]
+}
+```
 
 ## Startgg API
-`  "api": {
+` "api": {
     "startgg": {
       "key": "API TOKEN HERE"
     }
-  },`
+  },
+`
 
 where you put the api token you get from the start.gg page
 
