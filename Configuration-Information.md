@@ -1,7 +1,5 @@
 ## Overview
-~~Now thanks to the new and improved configschema.json, we generate a proper cfg file by running -nodecg defaultconfig slippi-hud- But you may be wondering what it does and this page is here to answer some questions. I've touched a little bit on it in the OBS page but I'm going to cover the whole thing here as well.~~
-
-Nodecg broke this in 2025, just now noticed. Should be able to fix it once I figure out the new syntax it wants. Just copy and replace nodecg/cfg/slippi-hud.json with the following code block in the meantime.
+Now thanks to the new and improved configschema.json, we generate a proper cfg file by running -nodecg defaultconfig slippi-hud- But you may be wondering what it does and this page is here to answer some questions. I've touched a little bit on it in the OBS page but I'm going to cover the whole thing here as well.
 
 ***
 Here's what a correctly generated file should look like.
