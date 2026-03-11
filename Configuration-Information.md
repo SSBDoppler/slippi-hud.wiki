@@ -56,7 +56,7 @@ Here's what a correctly generated file should look like.
 ## Startgg API
 ` "api": {
     "startgg": {
-      "key": "API TOKEN HERE"
+      "key": "API KEY HERE"
     }
   },
 `
