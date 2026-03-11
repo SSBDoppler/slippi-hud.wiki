@@ -8,7 +8,7 @@ Here's what a correctly generated file should look like.
   "automateAutoScoreToggle": false,
   "api": {
     "startgg": {
-      "key": ""
+      "key": "API KEY HERE"
     }
   },
   "hudTemplatePath": "elements/templates",
