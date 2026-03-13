@@ -4,7 +4,7 @@ To get started you should probably head over and [install node](https://nodejs.o
 
 Nodecg 2.6.1 (which this project runs on) currently requires node 18 or higher.
 
-The recommended for most users button should be correct.
+A LTS version should work, currently version 20 is recommended.
 
 Click that button and run the nodejs installer.
 
