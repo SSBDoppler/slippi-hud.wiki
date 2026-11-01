@@ -4,7 +4,7 @@ To get started you should probably head over and [install node](https://nodejs.o
 
 Nodecg 2.6.1 (which this project runs on) currently requires node 18 or higher.
 
-A LTS version should work, currently version 20 is recommended.
+A LTS version should work, currently version 24 is recommended. With Nodejs2Shell any odd numbered version not in active development should be avoided, and even numbered versions pre version 22 should also be avoided.
 
 Click that button and run the nodejs installer.
 
